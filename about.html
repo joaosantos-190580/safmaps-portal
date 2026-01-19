@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+  <meta charset="utf-8">
+  <title>Portal - SAFmaps</title>
+
+  <!-- mobile responsive meta -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  
+  <!-- ** Plugins Needed for the Project ** -->
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="plugins/bootstrap/bootstrap.min.css">
+  <!-- slick slider -->
+  <link rel="stylesheet" href="plugins/slick/slick.css">
+  <!-- themefy-icon -->
+  <link rel="stylesheet" href="plugins/themify-icons/themify-icons.css">
+  <!-- animation css -->
+  <link rel="stylesheet" href="plugins/animate/animate.css">
+  <!-- aos -->
+  <link rel="stylesheet" href="plugins/aos/aos.css">
+  <!-- venobox popup -->
+  <link rel="stylesheet" href="plugins/venobox/venobox.css">
+
+  <!-- Main Stylesheet -->
+  <link href="css/style.css" rel="stylesheet">
+  
+  <!--Favicon-->
+  <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+
+  <style>
+    @font-face {
+        font-family: "Hobo Std";
+        src: url("./fonts/HoboStd.otf");
+    }
+
+    .hobo_std {
+        font-family: "Hobo Std";
+        font-size: 3rem;
+    }    
+
+    @font-face {
+        font-family: "Ink Free";
+        src: url("./fonts/Inkfree.ttf");
+    }
+
+    .ink_free {
+        font-family: "Ink Free";
+        font-size: 3rem;
+        font-weight: bold;
+    } 
+
+    .fixed-top {
+          line-height: 0.1 !important;
+      }
+
+    .logo-footer {
+        display: inline !important;
+    }
+
+    .navigation {
+        background-color: #191a31 !important;
+    }    
+
+    .footer {
+        padding-top: 1rem !important;
+        padding-bottom: 1rem !important;
+    }    
+  </style>
+
+</head>
+
+<body>
+  
+
+<!-- header -->
+<header class="fixed-top header">
+  <!-- navbar -->
+ <div class="navigation w-100">
+   <div class="container" style="margin-right: 3rem !important;">
+     <nav class="navbar navbar-expand-lg navbar-light p-0" style="font-size: 1rem !important;">
+      <!--
+        <a class="navbar-brand" href="index.html">
+            <!-- <img src="images/logo.png" alt="logo"> --
+            <span class="ink_free" style="color:white; margin-left:-4rem">SAFmaps</span>
+        </a>
+      -->
+      <a class="navbar-brand" href="../index.html">
+          <img src="images/logo_safmaps_branco.png" width="17%" alt="logo">
+      </a>		  
+
+       <button class="navbar-toggler rounded-0" type="button" data-toggle="collapse" data-target="#navigation"
+         aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+         <span class="navbar-toggler-icon"></span>
+       </button>
+
+      <div class="collapse navbar-collapse" id="navigation">
+
+        <ul class="navbar-nav ml-auto text-center">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <!--
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+          -->
+          <li class="nav-item dropdown view active" >
+            <a class="nav-link dropdown-toggle" style="display: flex;" href="#" id="navbarDropdown" role="button" data-toggle="dropdown"
+              aria-haspopup="true" aria-expanded="false">
+              About
+            </a>
+            <div class="dropdown-menu" style="top: 76px !important" aria-labelledby="navbarDropdown">
+              <a class="dropdown-item" style="padding-bottom: .7em;" href="about.html">SAFmaps </a>
+              <a class="dropdown-item" style="padding-bottom: .7em;" href="links.html">Useful links </a>
+              <a class="dropdown-item" href="publications.html">Publications </a>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="http://www.safmaps.com/dbms-app/">Database</a>
+          </li> 
+        </ul>
+      </div>
+     </nav>
+   </div>
+ </div>
+</header>
+<!-- /header -->
+
+<!-- about us -->
+<!--
+    <section class="hero-section overlay bg-cover" data-background="images/banner/banner-4.jpg" style="padding: 130px 0 40px !important">
+-->
+<section class="hero-section overlay bg-cover" style="padding: 130px 0 40px !important">
+  <div class="container">
+    <!-- CLASSE REMOVIDA (div abaixo): align-items-center -->
+    <div class="row" style="margin-right: -7em !important;margin-left: -7em !important;">
+      <div class="col-md-6 order-1 order-md-1" style="text-align: center; padding-right: 2.5rem">
+        <!--
+            <h2 class="section-title" style="color: white; text-align: center;">About Our Partnership</h2>
+        -->
+        <p class="h2 text-primary font-secondary">About Our Partnership</p>
+        <p style="color: white; text-align: justify;">The projects were developed by two groups: one, in a collaboration between 
+            the University of Campinas (Unicamp) and the Boeing-Embraer Joint Research Center on Sustainable Aviation Fuels (SAF), 
+            and the second, in a partnership between Agroicone and the RSB. Both projects were supported by the Boeing Company. 
+            Information compiled and validated by the Unicamp-Boeing-Embraer project includes suitability of each feedstock 
+            in areas within one of the 12 Brazilian States in scope, besides the economics of the supply chains, data about 
+            potential pathways-refining process and aspects of sustainability. The Agroicone-RSB-Boeing project, on the other hand, 
+            provides a spatial explicit database on the availability of residues for the production of SAF throughout the 
+            Brazilian territory. The main goal for both projects is to provide interested stakeholders with an overview 
+            of the potential availability of promising feedstock for the production of SAF in Brazil. The information 
+            available in this platform can be visualized in the format of maps, reports and case studies related to each 
+            specific feedstock.</p>
+        <!--
+          <a href="team.html" class="btn btn-primary-outline">Learn more</a>
+        -->
+      </div>
+
+      <div class="col-md-6 order-2 order-md-2" style="text-align: center; padding-left: 2.5rem">
+        <!--
+            <img class="img-fluid w-52" src="images/about/about-us-3.png" alt="about image">
+        -->
+        <p class="h2 text-primary font-secondary">Disclaimer</p>
+        <p style="color: white; text-align: justify;">This project was conceived as a collaborative between the University of 
+              Campinas (Unicamp) and the Boeing-Embraer Joint Research Center for Sustainable Aviation Fuels (SAF). Information compiled and validated by the project include 
+              suitability of each feedstock in areas within one of the 12 Brazilian States in scope, supply chain economics, 
+              data about potential pathways-refining process and aspects of sustainability. Information can be visualized in 
+              the format of maps, reports and case studies related to one specific feedstock and region. </p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- /about us -->
+
+<!-- footer -->
+<footer>
+  <div class="footer bg-footer section">
+    <div class="container" style="max-width: 95% !important;">
+      <div class="row">
+      <!--  <div class="col-lg-4 col-sm-8 mb-5 mb-lg-0">  -->
+        <div class="col" style="text-align: center;">
+          <a class="logo-footer" href="https://www.unicamp.br/unicamp/" target="_blank"><img src="images/unicamp-branco_transparente.png" style="width: 27mm; margin: 0 0 0 1.8rem;"></a>
+          <a class="logo-footer" href="http://www.agroicone.com.br/" target="_blank"><img src="images/logo_Agroicone.png" style="width: 47mm; margin: 0 1.5rem 0 2rem;"></a>
+          <a class="logo-footer" href="https://www.geomeridium.com.br"  target="_blank"><img src="images/logo_geomeridium.png" style="width: 50mm; margin: 0 1.5rem;"></a>
+          <a class="logo-footer" href="http://www.rsb.org/" target="_blank"><img src="images/RSB-Logo-WOB-no name-2.png" style="width: 47mm; margin: 0 .2rem 0 .5rem;"></a>
+          <a class="logo-footer" href="https://embraer.com/br/pt"  target="_blank"><img src="images/EMB_Logo_RGB_white_transparente.png" style="width: 65.87mm; margin: 0 0 0 .5rem;"></a>          
+          <a class="logo-footer" href="https://www.boeing.com/" target="_blank"><img src="images/boeing_white_standard.png" style="width: 65.87mm;"></a>
+        </div>
+      </div>
+
+      <div class="row" style="display: none;">
+        <!-- company -->
+        <div class="col-lg-2 col-md-3 col-sm-4 col-6 mb-5 mb-md-0">
+          <ul class="list-unstyled">
+              <li class="mb-2">R. Mendeleyev, 200 - Cidade Universitária, Campinas - SP, 13083-860</li>
+          </ul>
+        </div>
+
+        <!-- support -->
+        <div class="col-lg-2 col-md-3 col-sm-4 col-6 mb-5 mb-md-0">
+          <h3 class="text-white">Contact us</h3>
+          <ul class="list-unstyled">            
+            <li class="mb-2">contact@safmaps.com</li>
+          </ul>
+        </div>
+        <br/><hr/><br/> 
+      </div>
+
+      <div class="row" style="margin: 1rem 0 .5rem;">
+        <div class="col-sm-7 text-sm-left text-left align-self-end">
+          <p class="mb-0">Copyright
+            <script>
+              var CurrentYear = new Date().getFullYear()
+              document.write(CurrentYear)
+            </script> 
+            © Theme By <a href="https://themefisher.com">themefisher.com</a> . All Rights Reserved.</p>
+        </div>  
+        <div class="col-sm-5 text-sm-right text-right">
+          <h3 class="text-white">Contact us</h3>
+          <ul class="list-unstyled">            
+            <li class="mb-2">contact@safmaps.com</li>
+          </ul>
+        </div>
+        <br/><hr/><br/>        
+      </div>
+     </div>
+  </div>
+</footer>
+<!-- /footer -->
+
+
+<!-- jQuery -->
+<script src="plugins/jQuery/jquery.min.js"></script>
+<!-- Bootstrap JS -->
+<script src="plugins/bootstrap/bootstrap.min.js"></script>
+<!-- slick slider -->
+<script src="plugins/slick/slick.min.js"></script>
+<!-- aos -->
+<script src="plugins/aos/aos.js"></script>
+<!-- venobox popup -->
+<script src="plugins/venobox/venobox.min.js"></script>
+<!-- mixitup filter -->
+<script src="plugins/mixitup/mixitup.min.js"></script>
+<!-- google map -->
+<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCcABaamniA6OL5YvYSpB3pFMNrXwXnLwU&libraries=places"></script>
+<script src="plugins/google-map/gmap.js"></script>
+
+<!-- Main Script -->
+<script src="js/script.js"></script>
+
+</body>
+</html>
